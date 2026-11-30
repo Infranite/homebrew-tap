@@ -1,36 +1,37 @@
 {
   "download_urls": {
-    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/770906138",
-    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/770906135"
+    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/809039812",
+    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/809039815"
   },
-  "formula_sha256": "cf318b678cf0686070c49b60c91e81ce63ba8108fe3cf1a60c2d72b62a97df80",
+  "formula_sha256": "ca238c968dfd4de1d5555ee26dd80e03d1733d5f0888772a425adc2d02e2d783",
   "manifest": {
     "api_protocol": 1,
     "assets": [
       {
-        "name": "steve-0.5.1-aarch64-apple-darwin-installer.tar.gz",
-        "sha256": "6028509e8ae821894048b9c21c5f82680557e949d393494862d1a6990c6206ff",
-        "size": 65346304,
+        "name": "steve-0.18.0-aarch64-apple-darwin-installer.tar.gz",
+        "sha256": "43314b9b9febcca2da07db2917676739ee78174478133bd281d03e72db4d98e7",
+        "size": 85252555,
         "target": "aarch64-apple-darwin"
       },
       {
-        "name": "steve-0.5.1-x86_64-unknown-linux-gnu-installer.tar.gz",
-        "sha256": "8d017b9b331f018ed955221d6a71dfbbe865209ba28573e031c67e2b729b2894",
-        "size": 71245060,
+        "name": "steve-0.18.0-x86_64-unknown-linux-gnu-installer.tar.gz",
+        "sha256": "efd32dbdd317ed1a2c58ce2b7b4a10a42967db780752be52db1fbe2c4c63b526",
+        "size": 93039106,
         "target": "x86_64-unknown-linux-gnu"
       }
     ],
     "cli_protocol": 2,
-    "commit": "1e0318a363ca2a5d1be11c1741e3303aef5776e6",
+    "commit": "db559f7b5da35789e09ac3f81cc78daf349fbcba",
     "format_version": 1,
-    "hub_version": "0.5.1",
+    "hub_version": "0.18.0",
+    "restic_version": "0.19.1",
     "schema": {
-      "max_read": 113,
-      "min_read": 113,
-      "target": 113
+      "max_read": 152,
+      "min_read": 152,
+      "target": 152
     },
-    "version": "0.5.1",
-    "web_version": "0.5.1"
+    "version": "0.18.0",
+    "web_version": "0.18.0"
   },
   "repository": "Infranite/steve"
 }

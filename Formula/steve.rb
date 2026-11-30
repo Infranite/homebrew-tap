@@ -1,24 +1,27 @@
 class Steve < Formula
   desc "Local workspace for autonomous agents"
   homepage "https://github.com/Infranite/steve"
-  version "0.5.1"
+  version "0.18.0"
   license "MIT"
+
+  # the ACP adapters (steve setup installs them with npm) are Node.js programs
+  depends_on "node"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sonoma
-    url "https://api.github.com/repos/Infranite/steve/releases/assets/770906138",
+    url "https://api.github.com/repos/Infranite/steve/releases/assets/809039812",
         headers: ["Accept: application/octet-stream"]
-    mirror "https://github.com/Infranite/steve/releases/download/v0.5.1/steve-0.5.1-aarch64-apple-darwin-installer.tar.gz"
-    sha256 "6028509e8ae821894048b9c21c5f82680557e949d393494862d1a6990c6206ff"
+    mirror "https://github.com/Infranite/steve/releases/download/v0.18.0/steve-0.18.0-aarch64-apple-darwin-installer.tar.gz"
+    sha256 "43314b9b9febcca2da07db2917676739ee78174478133bd281d03e72db4d98e7"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://api.github.com/repos/Infranite/steve/releases/assets/770906135",
+    url "https://api.github.com/repos/Infranite/steve/releases/assets/809039815",
         headers: ["Accept: application/octet-stream"]
-    mirror "https://github.com/Infranite/steve/releases/download/v0.5.1/steve-0.5.1-x86_64-unknown-linux-gnu-installer.tar.gz"
-    sha256 "8d017b9b331f018ed955221d6a71dfbbe865209ba28573e031c67e2b729b2894"
+    mirror "https://github.com/Infranite/steve/releases/download/v0.18.0/steve-0.18.0-x86_64-unknown-linux-gnu-installer.tar.gz"
+    sha256 "efd32dbdd317ed1a2c58ce2b7b4a10a42967db780752be52db1fbe2c4c63b526"
   end
 
   def install
@@ -26,13 +29,14 @@ class Steve < Formula
       glibc = Utils.safe_popen_read("getconf", "GNU_LIBC_VERSION").split.last
       odie "Steve requires glibc 2.35 or newer" if glibc.nil? || Version.new(glibc) < Version.new("2.35")
     end
-    libexec.install "bin", "ops", "web", "release.json", "LICENSE"
+    libexec.install "bin", "web", "release.json", "LICENSE"
     bin.install_symlink libexec/"bin/steve"
   end
 
   def caveats
     <<~EOS
       Set up a Hub with `steve setup`, then start it with `steve hub start`.
+      Setup installs the ACP adapters; `steve adapters status` shows them.
       For a remote Node, use `steve setup node --hub https://your-hub.example`.
       `steve hub doctor` and `steve node doctor` work without a reachable Hub.
       Homebrew installs the launcher and a verified bundle. Steve manages its
