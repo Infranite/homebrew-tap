@@ -4,6 +4,9 @@ class Steve < Formula
   version "@VERSION@"
   license "MIT"
 
+  # the ACP adapters (steve setup installs them with npm) are Node.js programs
+  depends_on "node"
+
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sonoma
@@ -26,13 +29,14 @@ class Steve < Formula
       glibc = Utils.safe_popen_read("getconf", "GNU_LIBC_VERSION").split.last
       odie "Steve requires glibc 2.35 or newer" if glibc.nil? || Version.new(glibc) < Version.new("2.35")
     end
-    libexec.install "bin", "ops", "web", "release.json", "LICENSE"
+    libexec.install "bin", "web", "release.json", "LICENSE"
     bin.install_symlink libexec/"bin/steve"
   end
 
   def caveats
     <<~EOS
       Set up a Hub with `steve setup`, then start it with `steve hub start`.
+      Setup installs the ACP adapters; `steve adapters status` shows them.
       For a remote Node, use `steve setup node --hub https://your-hub.example`.
       `steve hub doctor` and `steve node doctor` work without a reachable Hub.
       Homebrew installs the launcher and a verified bundle. Steve manages its
