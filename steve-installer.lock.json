@@ -1,37 +1,37 @@
 {
   "download_urls": {
-    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/823761586",
-    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/823761574"
+    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/829505009",
+    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/829505011"
   },
-  "formula_sha256": "1670797fefa68f6848727242f30e38a2f1de593df03599281e255b816dd8a2ea",
+  "formula_sha256": "69ec3b34f1b139d3798d69382e6d2505a73d526df9a000a3c106b8e03d88e6f9",
   "manifest": {
     "api_protocol": 1,
     "assets": [
       {
-        "name": "steve-0.23.0-aarch64-apple-darwin-installer.tar.gz",
-        "sha256": "26413576eaba5387f295a8a393d68968f0c2362892364bac9b2abf11221ed5ba",
-        "size": 87564241,
+        "name": "steve-0.24.0-aarch64-apple-darwin-installer.tar.gz",
+        "sha256": "fbfe72d5104cbbda77d8752468783447a12f9bdc0ad455180f96d52f09739d74",
+        "size": 92634594,
         "target": "aarch64-apple-darwin"
       },
       {
-        "name": "steve-0.23.0-x86_64-unknown-linux-gnu-installer.tar.gz",
-        "sha256": "7f1956b289edea17622084e44c34cdf2c79fd71a65cfbf61ad7ceee654c84ff9",
-        "size": 95485086,
+        "name": "steve-0.24.0-x86_64-unknown-linux-gnu-installer.tar.gz",
+        "sha256": "ec129db54f84829f4a1edd05bbaeda54bb5ac8d08a260f5458734546556f561d",
+        "size": 101073309,
         "target": "x86_64-unknown-linux-gnu"
       }
     ],
     "cli_protocol": 2,
-    "commit": "50901c6467cd555c6423b14a11b36dd0cfd4faca",
+    "commit": "6237abf6611251097442251561e869c8a7a73d3a",
     "format_version": 1,
-    "hub_version": "0.23.0",
+    "hub_version": "0.24.0",
     "restic_version": "0.19.1",
     "schema": {
-      "max_read": 160,
-      "min_read": 160,
-      "target": 160
+      "max_read": 164,
+      "min_read": 164,
+      "target": 164
     },
-    "version": "0.23.0",
-    "web_version": "0.23.0"
+    "version": "0.24.0",
+    "web_version": "0.24.0"
   },
   "repository": "Infranite/steve"
 }

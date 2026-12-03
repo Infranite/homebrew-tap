@@ -1,7 +1,7 @@
 class Steve < Formula
   desc "Local workspace for autonomous agents"
   homepage "https://github.com/Infranite/steve"
-  version "0.23.0"
+  version "0.24.0"
   license "MIT"
 
   # the ACP adapters (steve setup installs them with npm) are Node.js programs
@@ -10,18 +10,18 @@ class Steve < Formula
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sonoma
-    url "https://api.github.com/repos/Infranite/steve/releases/assets/823761586",
+    url "https://api.github.com/repos/Infranite/steve/releases/assets/829505009",
         headers: ["Accept: application/octet-stream"]
-    mirror "https://github.com/Infranite/steve/releases/download/v0.23.0/steve-0.23.0-aarch64-apple-darwin-installer.tar.gz"
-    sha256 "26413576eaba5387f295a8a393d68968f0c2362892364bac9b2abf11221ed5ba"
+    mirror "https://github.com/Infranite/steve/releases/download/v0.24.0/steve-0.24.0-aarch64-apple-darwin-installer.tar.gz"
+    sha256 "fbfe72d5104cbbda77d8752468783447a12f9bdc0ad455180f96d52f09739d74"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://api.github.com/repos/Infranite/steve/releases/assets/823761574",
+    url "https://api.github.com/repos/Infranite/steve/releases/assets/829505011",
         headers: ["Accept: application/octet-stream"]
-    mirror "https://github.com/Infranite/steve/releases/download/v0.23.0/steve-0.23.0-x86_64-unknown-linux-gnu-installer.tar.gz"
-    sha256 "7f1956b289edea17622084e44c34cdf2c79fd71a65cfbf61ad7ceee654c84ff9"
+    mirror "https://github.com/Infranite/steve/releases/download/v0.24.0/steve-0.24.0-x86_64-unknown-linux-gnu-installer.tar.gz"
+    sha256 "ec129db54f84829f4a1edd05bbaeda54bb5ac8d08a260f5458734546556f561d"
   end
 
   def install
