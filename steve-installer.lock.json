@@ -1,37 +1,37 @@
 {
   "download_urls": {
-    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/820153760",
-    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/820153762"
+    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/823761586",
+    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/823761574"
   },
-  "formula_sha256": "4f08d30f64f64a082f75ac099a86d212656f925763398d2995647e2a109877a3",
+  "formula_sha256": "1670797fefa68f6848727242f30e38a2f1de593df03599281e255b816dd8a2ea",
   "manifest": {
     "api_protocol": 1,
     "assets": [
       {
-        "name": "steve-0.22.0-aarch64-apple-darwin-installer.tar.gz",
-        "sha256": "7e3194c9fc99ed70fc918d3d0dcc275d0ca5fd99368ed5040af39ffde240a41e",
-        "size": 85841385,
+        "name": "steve-0.23.0-aarch64-apple-darwin-installer.tar.gz",
+        "sha256": "26413576eaba5387f295a8a393d68968f0c2362892364bac9b2abf11221ed5ba",
+        "size": 87564241,
         "target": "aarch64-apple-darwin"
       },
       {
-        "name": "steve-0.22.0-x86_64-unknown-linux-gnu-installer.tar.gz",
-        "sha256": "87aa31d8c6424d2b909fe366fdc790001a1e7e9536bceb411f4e2988413a97b9",
-        "size": 93888795,
+        "name": "steve-0.23.0-x86_64-unknown-linux-gnu-installer.tar.gz",
+        "sha256": "7f1956b289edea17622084e44c34cdf2c79fd71a65cfbf61ad7ceee654c84ff9",
+        "size": 95485086,
         "target": "x86_64-unknown-linux-gnu"
       }
     ],
     "cli_protocol": 2,
-    "commit": "0441e2ff8698b99ee53dd986359f1106d58e4f4a",
+    "commit": "50901c6467cd555c6423b14a11b36dd0cfd4faca",
     "format_version": 1,
-    "hub_version": "0.22.0",
+    "hub_version": "0.23.0",
     "restic_version": "0.19.1",
     "schema": {
-      "max_read": 154,
-      "min_read": 154,
-      "target": 154
+      "max_read": 160,
+      "min_read": 160,
+      "target": 160
     },
-    "version": "0.22.0",
-    "web_version": "0.22.0"
+    "version": "0.23.0",
+    "web_version": "0.23.0"
   },
   "repository": "Infranite/steve"
 }
