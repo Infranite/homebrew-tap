@@ -1,37 +1,37 @@
 {
   "download_urls": {
-    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/829505009",
-    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/829505011"
+    "aarch64-apple-darwin": "https://api.github.com/repos/Infranite/steve/releases/assets/830034423",
+    "x86_64-unknown-linux-gnu": "https://api.github.com/repos/Infranite/steve/releases/assets/830034424"
   },
-  "formula_sha256": "69ec3b34f1b139d3798d69382e6d2505a73d526df9a000a3c106b8e03d88e6f9",
+  "formula_sha256": "addbef1664d5bb43f056e6fdbd71e4a1cbc93bf2cf9724475d0156cf30b637fb",
   "manifest": {
     "api_protocol": 1,
     "assets": [
       {
-        "name": "steve-0.24.0-aarch64-apple-darwin-installer.tar.gz",
-        "sha256": "fbfe72d5104cbbda77d8752468783447a12f9bdc0ad455180f96d52f09739d74",
-        "size": 92634594,
+        "name": "steve-0.24.1-aarch64-apple-darwin-installer.tar.gz",
+        "sha256": "cc92bfea487a7643f30e611b46c9a4265bd1506c4eb67c86bce4247b0a4604e0",
+        "size": 92758255,
         "target": "aarch64-apple-darwin"
       },
       {
-        "name": "steve-0.24.0-x86_64-unknown-linux-gnu-installer.tar.gz",
-        "sha256": "ec129db54f84829f4a1edd05bbaeda54bb5ac8d08a260f5458734546556f561d",
-        "size": 101073309,
+        "name": "steve-0.24.1-x86_64-unknown-linux-gnu-installer.tar.gz",
+        "sha256": "eed68eb7ada4a9ff543f55e669c486a51bf7337e79204404f5353dda56fdb2b1",
+        "size": 100981669,
         "target": "x86_64-unknown-linux-gnu"
       }
     ],
     "cli_protocol": 2,
-    "commit": "6237abf6611251097442251561e869c8a7a73d3a",
+    "commit": "59a3e2e3015c97f3c178c3af04b1a632738e889c",
     "format_version": 1,
-    "hub_version": "0.24.0",
+    "hub_version": "0.24.1",
     "restic_version": "0.19.1",
     "schema": {
       "max_read": 164,
       "min_read": 164,
       "target": 164
     },
-    "version": "0.24.0",
-    "web_version": "0.24.0"
+    "version": "0.24.1",
+    "web_version": "0.24.1"
   },
   "repository": "Infranite/steve"
 }
